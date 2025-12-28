@@ -1,0 +1,130 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="680,726" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="546,661" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Browser Chrome: Amaran (2024) - IMDb" sap:VirtualizedContainerService.HintSize="484,550" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="01e84413-eb78-4a80-a9fe-2f7cb5b16e1e" Version="V2" WindowResize="Maximize">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,333" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'All'" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,218" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="01e84413-eb78-4a80-a9fe-2f7cb5b16e1e" Text="aranmanai" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.imdb.com/title/tt27118357/?ref_=fn_all_ttl_1" CvElementArea="240, 105, 713, 35" CvType="InputBox" DesignTimeRectangle="291, 107, 606, 31" DesignTimeScaleFactor="1" ElementType="InputBox" FriendlyName="'INPUT suggestion-search'" FullSelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' type='text' class='imdb-header-search__input searchTypeahead__input react-autosuggest__input' aaname='' /&gt;" Guid="8071f7bf-3033-4bed-bf65-6938f205a577" InformativeScreenshot="0a94ca8764c6bcf31f542f85de3b56d4.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amaran (2024) - IMDb' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target CvTextArea="243, 114, 19, 14" CvTextArgument="All" CvType="Text" DesignTimeRectangle="232, 107, 59, 32" ElementType="Text" FriendlyName="'All'" FullSelectorArgument="&lt;webctrl aria-label='All' tag='LABEL' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='All' tag='LABEL' type='' class='ipc-btn ipc-btn--single-padding ipc-btn--center-align-content ipc-btn--default-height ipc-btn--core-base ipc-btn--theme-base ipc-btn--button-radius ipc-btn--on-textPrimary ipc-text-button searchCatSelector-button searchCatSelector__opener searchform__categories nav-search-form__categories' aaname='' check:innerText='All' /&gt;" SearchSteps="FuzzySelector, CV" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="d62642abc0bda407dedaf81703eadcaf.jpg" Selector="&lt;html app='chrome.exe' title='Amaran (2024) - IMDb' /&gt;" Title="Amaran (2024) - IMDb" Url="https://www.imdb.com/title/tt27118357/?ref_=fn_all_ttl_1" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
